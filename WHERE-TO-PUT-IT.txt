@@ -1,0 +1,21 @@
+split_music.cmd - song preparation for the Ogryn Rock Radio mod
+
+Where it goes
+  Put split_music.cmd in the mod's music folder:
+    <Darktide folder>\mods\ogryn_rock_radio\audio\music
+  For a Steam install that is usually:
+    C:\Program Files (x86)\Steam\steamapps\common\Warhammer 40,000 DARKTIDE\mods\ogryn_rock_radio\audio\music
+  Put your own songs (mp3, ogg, wav, flac, m4a, opus) in that same folder.
+  The script refuses to run from any other folder.
+
+What it needs
+  ffmpeg.exe, either on your PATH or beside the script.
+  Download: https://ffmpeg.org/download.html (Windows builds)
+
+How to use it
+  1. Double-click split_music.cmd.
+  2. It cuts each song into 10 second chunks inside a "chunks" folder, and
+     writes a small .env loudness file beside each chunk for the eye glow.
+  3. Press the rescan key in game, or restart the game.
+
+Your original songs are not changed. The mod never runs this script; you run it yourself.
